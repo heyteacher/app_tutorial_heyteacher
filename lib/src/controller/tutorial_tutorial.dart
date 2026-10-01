@@ -37,6 +37,8 @@ class Tutorial {
                 count++;
                 if (count < entries.length) {
                   overlayState.insert(entries[count]);
+                } else {
+                  tutorialCompleter.complete();
                 }
               } else {
                 // If this is the last tutorial step, complete the tutorial
