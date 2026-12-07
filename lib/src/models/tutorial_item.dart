@@ -1,5 +1,5 @@
 import 'package:app_tutorial_heyteacher/src/models/shape_models.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// This is the class that will be used to create the shapes
 class TutorialItem {

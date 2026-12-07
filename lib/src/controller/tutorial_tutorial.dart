@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:app_tutorial_heyteacher/src/models/tutorial_item.dart';
 import 'package:app_tutorial_heyteacher/src/painter/painter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Tutorial class
 class Tutorial {

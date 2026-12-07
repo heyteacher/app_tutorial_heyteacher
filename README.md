@@ -1,7 +1,7 @@
 # Flutter App Onboarding
 
 > [!IMPORTANT]
-> this is an unoffical fork of <https://github.com/aikenahac/app_tutorial> which contains commits collected in this [pull request](https://github.com/aikenahac/app_tutorial/pull/6)
+> this is an unoffical fork of <https://github.com/aikenahac/app_tutorial> which contains commits collected in this [pull request](https://github.com/aikenahac/app_tutorial/pull/6)  and updated to be compatible with flutter 3.50.2
 
 <img src="https://raw.githubusercontent.com/heyteacher/app_tutorial_heyteacher/master/assets/tutorial_demo.gif" alt="roundedRectangle" width="200"/>
 

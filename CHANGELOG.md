@@ -1,5 +1,7 @@
 # Change Log
 
+## [1.0.11] - upgrade flutter to `3.50.2` and migrate to standalone `material_ui` package
+
 ## [1.0.10] - fix invocation of `onTutorialComplete` callback when completed
 
 ## [1.0.9] - bug fixing
