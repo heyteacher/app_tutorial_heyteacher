@@ -12,3 +12,4 @@ build/
 
 # Mac
 .DS_Store
+example/pubspec.lock

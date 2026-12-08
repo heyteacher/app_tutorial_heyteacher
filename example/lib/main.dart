@@ -10,7 +10,7 @@ void main() {
 /// Example App
 class MyApp extends StatelessWidget {
   /// Creates the widget.
-  const MyApp({super.key});
+  const new({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
 /// Example Home Page
 class MyHomePage extends StatefulWidget {
   /// Creates the widget. create
-  const MyHomePage({required this._title, super.key});
+  const new({required this._title, super.key});
 
   final String _title;
 
@@ -56,7 +56,7 @@ class _MyHomePageState extends State<MyHomePage> {
       TutorialItem(
         globalKey: _incrementKey,
         color: Colors.black.withValues(alpha: 0.6),
-        borderRadius: const Radius.circular(15),
+        shapeFocus: ShapeFocus.oval,
         child: const TutorialItemContent(
           title: 'Increment button',
           content: 'This is the increment button',
@@ -64,8 +64,6 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       TutorialItem(
         globalKey: _textKey,
-        shapeFocus: ShapeFocus.square,
-        borderRadius: const Radius.circular(15),
         child: const TutorialItemContent(
           title: 'Counter text',
           content: 'This is the text that displays the status of the counter',
@@ -113,22 +111,20 @@ class _MyHomePageState extends State<MyHomePage> {
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
         title: Text(widget._title),
-        leading: Icon(
-          Icons.add_circle_outline_rounded,
-          key: _avatarKey,
-        ),
+        leading: Icon(Icons.add_circle_outline_rounded, key: _avatarKey),
       ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            const Text(
-              'You have pushed the button this many times:',
-            ),
-            Text(
-              '$_counter',
-              key: _textKey,
-              style: Theme.of(context).textTheme.headlineMedium,
+            SizedBox(
+              height: 200,
+              child: Text(
+                key: _textKey,
+                textAlign: TextAlign.center,
+                'You have pushed the button this many times:\n\n$_counter',
+                style: Theme.of(context).textTheme.headlineMedium,
+              ),
             ),
           ],
         ),
@@ -146,11 +142,7 @@ class _MyHomePageState extends State<MyHomePage> {
 /// Tutorial Item Content
 class TutorialItemContent extends StatelessWidget {
   /// Creates the widget.
-  const TutorialItemContent({
-    required this._title,
-    required this._content,
-    super.key,
-  });
+  const new({required this._title, required this._content, super.key});
 
   final String _title;
   final String _content;
@@ -166,10 +158,7 @@ class TutorialItemContent extends StatelessWidget {
           padding: EdgeInsets.symmetric(horizontal: width * 0.1),
           child: Column(
             children: [
-              Text(
-                _title,
-                style: const TextStyle(color: Colors.white),
-              ),
+              Text(_title, style: const TextStyle(color: Colors.white)),
               const SizedBox(height: 10),
               Text(
                 _content,
